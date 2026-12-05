@@ -4,7 +4,7 @@
         "full_name": "D4Vinci/Scrapling",
         "url": "https://github.com/D4Vinci/Scrapling",
         "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-        "stars": 107949,
+        "stars": 108067,
         "version": "v0.5.2",
         "updated_at": "2026-11-29",
         "topics": [
@@ -35,7 +35,7 @@
         "full_name": "alirezamika/autoscraper",
         "url": "https://github.com/alirezamika/autoscraper",
         "description": "A Smart, Automatic, Fast and Lightweight Web Scraper for Python",
-        "stars": 8154,
+        "stars": 8153,
         "version": "v1.1.14",
         "updated_at": "2022-07-17",
         "topics": [
@@ -58,7 +58,7 @@
         "full_name": "niespodd/browser-fingerprinting",
         "url": "https://github.com/niespodd/browser-fingerprinting",
         "description": "Analysis of Bot Protection systems with available countermeasures \ud83d\udebf. How to defeat anti-bot system \ud83d\udc7b and get around browser fingerprinting scripts \ud83d\udd75\ufe0f\u200d\u2642\ufe0f when scraping the web?",
-        "stars": 5181,
+        "stars": 5182,
         "version": "-",
         "updated_at": "2026-07-27",
         "topics": [
@@ -87,7 +87,7 @@
         "full_name": "daijro/camoufox",
         "url": "https://github.com/daijro/camoufox",
         "description": "\ud83e\udd8a Anti-detect browser",
-        "stars": 14178,
+        "stars": 14196,
         "version": "v159.0-beta.43",
         "updated_at": "2026-11-22",
         "topics": [
@@ -130,7 +130,7 @@
         "full_name": "itsOwen/CyberScraper-2077",
         "url": "https://github.com/itsOwen/CyberScraper-2077",
         "description": "A Powerful web scraper powered by LLM | OpenAI, Gemini & Ollama",
-        "stars": 3311,
+        "stars": 3310,
         "version": "-",
         "updated_at": "2026-10-12",
         "topics": [
@@ -149,7 +149,7 @@
         "full_name": "scrapoxy/scrapoxy",
         "url": "https://github.com/scrapoxy/scrapoxy",
         "description": "Scrapoxy has been discontinued.",
-        "stars": 2402,
+        "stars": 2400,
         "version": "-",
         "updated_at": "2026-02-07",
         "topics": []
@@ -159,7 +159,7 @@
         "full_name": "requests-cache/requests-cache",
         "url": "https://github.com/requests-cache/requests-cache",
         "description": "Persistent HTTP cache for python requests",
-        "stars": 1512,
+        "stars": 1511,
         "version": "v1.3.0",
         "updated_at": "2026-02-02",
         "topics": [
@@ -180,7 +180,7 @@
         "full_name": "ScrapeGraphAI/Scrapegraph-ai",
         "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
         "description": "Python scraper based on AI",
-        "stars": 33059,
+        "stars": 33068,
         "version": "v2.3.1",
         "updated_at": "2026-10-06",
         "topics": [
@@ -211,7 +211,7 @@
         "full_name": "Kaliiiiiiiiii-Vinyzu/patchright",
         "url": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright",
         "description": "Undetected version of the Playwright testing and automation library.",
-        "stars": 5354,
+        "stars": 5357,
         "version": "v1.64.1",
         "updated_at": "2026-10-15",
         "topics": [
@@ -242,7 +242,7 @@
         "full_name": "getmaxun/maxun",
         "url": "https://github.com/getmaxun/maxun",
         "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
-        "stars": 18622,
+        "stars": 18623,
         "version": "v0.1.1",
         "updated_at": "2026-11-26",
         "topics": [
@@ -271,7 +271,7 @@
         "full_name": "hyperbrowserai/HyperAgent",
         "url": "https://github.com/hyperbrowserai/HyperAgent",
         "description": "AI Browser Automation",
-        "stars": 1622,
+        "stars": 1629,
         "version": "v1.0.0",
         "updated_at": "2025-11-19",
         "topics": [
@@ -289,7 +289,7 @@
         "full_name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 216662,
+        "stars": 216922,
         "version": "v2.11.0",
         "updated_at": "2026-06-19",
         "topics": [
@@ -319,7 +319,7 @@
         "full_name": "cdpdriver/zendriver",
         "url": "https://github.com/cdpdriver/zendriver",
         "description": "A blazing fast, async-first, undetectable webscraping/web automation framework based on ultrafunkamsterdam/nodriver. Now with Docker support!",
-        "stars": 1495,
+        "stars": 1496,
         "version": "v0.18.0",
         "updated_at": "2026-11-21",
         "topics": [
@@ -345,7 +345,7 @@
         "full_name": "Kaliiiiiiiiii-Vinyzu/patchright-python",
         "url": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python",
         "description": "Undetected Python version of the Playwright testing and automation library. ",
-        "stars": 1615,
+        "stars": 1617,
         "version": "v1.62.0",
         "updated_at": "2026-08-17",
         "topics": [
@@ -393,7 +393,7 @@
         "full_name": "raznem/parsera",
         "url": "https://github.com/raznem/parsera",
         "description": "Lightweight library for scraping web-sites with LLMs",
-        "stars": 1373,
+        "stars": 1372,
         "version": "v0.2.6",
         "updated_at": "2025-10-08",
         "topics": [
@@ -452,7 +452,7 @@
         "full_name": "gosom/google-maps-scraper",
         "url": "https://github.com/gosom/google-maps-scraper",
         "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
-        "stars": 8614,
+        "stars": 8626,
         "version": "v1.30.1",
         "updated_at": "2026-11-28",
         "topics": [
@@ -497,7 +497,7 @@
         "full_name": "BrowserCash/teracrawl",
         "url": "https://github.com/BrowserCash/teracrawl",
         "description": "High-performance web crawler API optimized for LLMs. Turn any search or website into clean Markdown using remote browsers. Firecrawl alternative",
-        "stars": 292,
+        "stars": 293,
         "version": "v1.0.0",
         "updated_at": "2025-12-03",
         "topics": [
@@ -526,7 +526,7 @@
         "full_name": "kalil0321/reverse-api-engineer",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "stars": 5081,
+        "stars": 5106,
         "version": "v0.17.0",
         "updated_at": "2026-11-29",
         "topics": []
@@ -565,7 +565,7 @@
         "full_name": "any4ai/AnyCrawl",
         "url": "https://github.com/any4ai/AnyCrawl",
         "description": "AnyCrawl \ud83d\ude80: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing.",
-        "stars": 3619,
+        "stars": 3621,
         "version": "v1.2.1",
         "updated_at": "2026-09-19",
         "topics": [
@@ -623,7 +623,7 @@
         "full_name": "adbar/trafilatura",
         "url": "https://github.com/adbar/trafilatura",
         "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
-        "stars": 7289,
+        "stars": 7291,
         "version": "v2.4.0",
         "updated_at": "2026-11-23",
         "topics": [
@@ -683,7 +683,7 @@
         "full_name": "request/request",
         "url": "https://github.com/request/request",
         "description": "\ud83c\udfca\ud83c\udffe Simplified HTTP request client.",
-        "stars": 25473,
+        "stars": 25471,
         "version": "-",
         "updated_at": "2020-02-11",
         "topics": []
@@ -776,7 +776,7 @@
         "full_name": "axios/axios",
         "url": "https://github.com/axios/axios",
         "description": "Promise based HTTP client for the browser and node.js",
-        "stars": 109536,
+        "stars": 109534,
         "version": "v1.22.0",
         "updated_at": "2026-12-02",
         "topics": [
@@ -792,7 +792,7 @@
         "full_name": "forwardemail/superagent",
         "url": "https://github.com/forwardemail/superagent",
         "description": "Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, and @lassjs.",
-        "stars": 16642,
+        "stars": 16643,
         "version": "v10.4.2",
         "updated_at": "2026-11-07",
         "topics": []
@@ -893,7 +893,7 @@
         "full_name": "bda-research/node-crawler",
         "url": "https://github.com/bda-research/node-crawler",
         "description": "Web Crawler/Spider for NodeJS + server-side jQuery ;-)",
-        "stars": 6796,
+        "stars": 6795,
         "version": "v2.1.1",
         "updated_at": "2026-06-16",
         "topics": [
@@ -921,7 +921,7 @@
         "full_name": "apify/crawlee",
         "url": "https://github.com/apify/crawlee",
         "description": "Crawlee\u2014A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
-        "stars": 26664,
+        "stars": 26672,
         "version": "v4.0.0",
         "updated_at": "2026-12-03",
         "topics": [
@@ -975,7 +975,7 @@
         "full_name": "ariya/phantomjs",
         "url": "https://github.com/ariya/phantomjs",
         "description": "Scriptable Headless Browser",
-        "stars": 29399,
+        "stars": 29398,
         "version": "-",
         "updated_at": "2020-07-13",
         "topics": [
@@ -1022,7 +1022,7 @@
         "full_name": "assaf/zombie",
         "url": "https://github.com/assaf/zombie",
         "description": "Insanely fast, full-stack, headless browser testing using node.js",
-        "stars": 5617,
+        "stars": 5616,
         "version": "6.1.4",
         "updated_at": "2018-11-27",
         "topics": []
@@ -1048,7 +1048,7 @@
         "full_name": "puppeteer/puppeteer",
         "url": "https://github.com/puppeteer/puppeteer",
         "description": "JavaScript API for Chrome and Firefox",
-        "stars": 95941,
+        "stars": 95940,
         "version": "browsers-v3.3.1",
         "updated_at": "2026-12-02",
         "topics": [
@@ -1127,7 +1127,7 @@
         "full_name": "microsoft/playwright",
         "url": "https://github.com/microsoft/playwright",
         "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-        "stars": 101751,
+        "stars": 101817,
         "version": "v1.65.2",
         "updated_at": "2026-12-01",
         "topics": [
@@ -1316,7 +1316,7 @@
         "full_name": "bgrins/TinyColor",
         "url": "https://github.com/bgrins/TinyColor",
         "description": "Fast, small color manipulation and conversion for JavaScript",
-        "stars": 5250,
+        "stars": 5251,
         "version": "1.0.0",
         "updated_at": "2014-07-06",
         "topics": [
@@ -1329,7 +1329,7 @@
         "full_name": "faisalman/ua-parser-js",
         "url": "https://github.com/faisalman/ua-parser-js",
         "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
-        "stars": 10223,
+        "stars": 10222,
         "version": "2.0.10",
         "updated_at": "2026-05-21",
         "topics": [
@@ -1455,7 +1455,7 @@
         "full_name": "markdown-it/markdown-it",
         "url": "https://github.com/markdown-it/markdown-it",
         "description": "Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed",
-        "stars": 22084,
+        "stars": 22083,
         "version": "-",
         "updated_at": "2026-10-16",
         "topics": [
@@ -1631,7 +1631,7 @@
         "full_name": "caolan/async",
         "url": "https://github.com/caolan/async",
         "description": "Async utilities for node and the browser",
-        "stars": 28122,
+        "stars": 28114,
         "version": "v2.3.0",
         "updated_at": "2017-04-06",
         "topics": [
@@ -1659,7 +1659,7 @@
         "full_name": "OptimalBits/bull",
         "url": "https://github.com/OptimalBits/bull",
         "description": "Premium Queue package for handling distributed jobs and messages in NodeJS.",
-        "stars": 16270,
+        "stars": 16267,
         "version": "v4.16.5",
         "updated_at": "2024-12-18",
         "topics": [
@@ -1794,7 +1794,7 @@
         "full_name": "fent/node-ytdl-core",
         "url": "https://github.com/fent/node-ytdl-core",
         "description": "YouTube video downloader in javascript.",
-        "stars": 4732,
+        "stars": 4731,
         "version": "v4.11.5",
         "updated_at": "2023-07-14",
         "topics": [
@@ -1979,7 +1979,7 @@
         "full_name": "lexiforest/curl_cffi",
         "url": "https://github.com/lexiforest/curl_cffi",
         "description": "Python binding for curl-impersonate fork via cffi. A http client that can impersonate browser tls/ja3/http2 fingerprints.",
-        "stars": 6958,
+        "stars": 6959,
         "version": "v0.17.1b1",
         "updated_at": "2026-11-29",
         "topics": [
@@ -2016,7 +2016,7 @@
         "full_name": "projectdiscovery/httpx",
         "url": "https://github.com/projectdiscovery/httpx",
         "description": "httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library.",
-        "stars": 10693,
+        "stars": 10695,
         "version": "v1.13.0",
         "updated_at": "2026-12-02",
         "topics": [
@@ -2083,7 +2083,7 @@
         "full_name": "secdev/scapy",
         "url": "https://github.com/secdev/scapy",
         "description": "Scapy: the Python-based interactive packet manipulation program & library.",
-        "stars": 12725,
+        "stars": 12724,
         "version": "v2.8.0",
         "updated_at": "2026-10-02",
         "topics": [
@@ -2108,7 +2108,7 @@
         "full_name": "fortra/impacket",
         "url": "https://github.com/fortra/impacket",
         "description": "Impacket is a collection of Python classes for working with network protocols.",
-        "stars": 16354,
+        "stars": 16357,
         "version": "impacket_0_13_1",
         "updated_at": "2026-05-19",
         "topics": [
@@ -2191,7 +2191,7 @@
         "full_name": "scrapy/scrapy",
         "url": "https://github.com/scrapy/scrapy",
         "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
-        "stars": 65776,
+        "stars": 65789,
         "version": "2.20.0",
         "updated_at": "2026-11-06",
         "topics": [
@@ -2292,7 +2292,7 @@
         "full_name": "unclecode/crawl4ai",
         "url": "https://github.com/unclecode/crawl4ai",
         "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-        "stars": 88476,
+        "stars": 88501,
         "version": "v0.9.6",
         "updated_at": "2026-11-20",
         "topics": [
@@ -2465,7 +2465,7 @@
         "full_name": "VeNoMouS/cloudscraper",
         "url": "https://github.com/VeNoMouS/cloudscraper",
         "description": "A Python module to bypass Cloudflare's anti-bot page.",
-        "stars": 6837,
+        "stars": 6839,
         "version": "3.0.0",
         "updated_at": "2025-06-10",
         "topics": [
@@ -2532,7 +2532,7 @@
         "full_name": "kurtmckee/feedparser",
         "url": "https://github.com/kurtmckee/feedparser",
         "description": "Parse feeds in Python",
-        "stars": 2461,
+        "stars": 2460,
         "version": "v6.0.14",
         "updated_at": "2026-07-30",
         "topics": [
@@ -2584,8 +2584,8 @@
         "url": "https://github.com/martinblech/xmltodict",
         "description": "Python module that makes working with XML feel like you are working with JSON",
         "stars": 5758,
-        "version": "v1.0.5",
-        "updated_at": "2026-12-02",
+        "version": "v1.0.6",
+        "updated_at": "2026-12-04",
         "topics": []
     },
     {
@@ -2720,7 +2720,7 @@
         "full_name": "scrapinghub/extruct",
         "url": "https://github.com/scrapinghub/extruct",
         "description": "Extract embedded metadata from HTML markup",
-        "stars": 988,
+        "stars": 990,
         "version": "-",
         "updated_at": "2026-10-15",
         "topics": [
@@ -2748,7 +2748,7 @@
         "full_name": "seatgeek/fuzzywuzzy",
         "url": "https://github.com/seatgeek/fuzzywuzzy",
         "description": "Fuzzy String Matching in Python",
-        "stars": 9228,
+        "stars": 9227,
         "version": "0.18.0",
         "updated_at": "2020-02-13",
         "topics": []
@@ -2758,7 +2758,7 @@
         "full_name": "rspeer/python-ftfy",
         "url": "https://github.com/rspeer/python-ftfy",
         "description": "Fixes mojibake and other glitches in Unicode text, after the fact.",
-        "stars": 4067,
+        "stars": 4068,
         "version": "v6.3.1",
         "updated_at": "2024-10-26",
         "topics": []
@@ -2988,7 +2988,7 @@
         "full_name": "scrapinghub/dateparser",
         "url": "https://github.com/scrapinghub/dateparser",
         "description": "python parser for human readable dates",
-        "stars": 2867,
+        "stars": 2868,
         "version": "v1.5.1",
         "updated_at": "2026-11-17",
         "topics": [
@@ -3000,7 +3000,7 @@
         "full_name": "scrapinghub/price-parser",
         "url": "https://github.com/scrapinghub/price-parser",
         "description": "Extract price amount and currency symbol from a raw text string",
-        "stars": 352,
+        "stars": 353,
         "version": "-",
         "updated_at": "2026-11-02",
         "topics": [
@@ -3086,7 +3086,7 @@
         "full_name": "brianray/MarMir",
         "url": "https://github.com/brianray/MarMir",
         "description": "Python powered spreadsheets",
-        "stars": 174,
+        "stars": 173,
         "version": "mm3",
         "updated_at": "2018-08-14",
         "topics": []
@@ -3096,7 +3096,7 @@
         "full_name": "euske/pdfminer",
         "url": "https://github.com/euske/pdfminer",
         "description": "Python PDF Parser (Not actively maintained). Check out pdfminer.six.",
-        "stars": 5261,
+        "stars": 5262,
         "version": "-",
         "updated_at": "2020-01-18",
         "topics": []
@@ -3207,7 +3207,7 @@
         "full_name": "Nykakin/chompjs",
         "url": "https://github.com/Nykakin/chompjs",
         "description": "Parsing JavaScript objects into Python data structures",
-        "stars": 221,
+        "stars": 222,
         "version": "-",
         "updated_at": "2026-10-27",
         "topics": []
@@ -3283,7 +3283,7 @@
         "full_name": "isnowfy/snownlp",
         "url": "https://github.com/isnowfy/snownlp",
         "description": "Python library for processing Chinese text",
-        "stars": 6642,
+        "stars": 6644,
         "version": "-",
         "updated_at": "2020-01-19",
         "topics": []
@@ -3419,7 +3419,7 @@
         "full_name": "microsoft/playwright-python",
         "url": "https://github.com/microsoft/playwright-python",
         "description": "Python version of the Playwright testing and automation library.",
-        "stars": 15155,
+        "stars": 15158,
         "version": "v1.65.3",
         "updated_at": "2026-12-01",
         "topics": [
@@ -3433,8 +3433,8 @@
         "name": "SeleniumBase",
         "full_name": "seleniumbase/SeleniumBase",
         "url": "https://github.com/seleniumbase/SeleniumBase",
-        "description": "\ud83d\udcca Python APIs for web automation, testing, and bypassing bot-detection with ease.",
-        "stars": 13308,
+        "description": "A library for browser automation, E2E testing, and bypassing bot-detection. Download visited websites as HTML, PDF, and PNG. The test harness has detailed reporting tools via pytest. CDP Mode provides super stealth, which also works with Playwright.",
+        "stars": 13309,
         "version": "v4.59.2",
         "updated_at": "2026-11-29",
         "topics": [
@@ -3492,7 +3492,7 @@
         "full_name": "apify/crawlee-python",
         "url": "https://github.com/apify/crawlee-python",
         "description": "Crawlee\u2014A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
-        "stars": 9709,
+        "stars": 9712,
         "version": "v1.11.5",
         "updated_at": "2026-12-01",
         "topics": [
@@ -3550,7 +3550,7 @@
         "full_name": "spyoungtech/grequests",
         "url": "https://github.com/spyoungtech/grequests",
         "description": "Requests + Gevent = <3",
-        "stars": 4569,
+        "stars": 4570,
         "version": "v0.7.0",
         "updated_at": "2023-06-08",
         "topics": []
@@ -3699,7 +3699,7 @@
         "full_name": "john-kurkowski/tldextract",
         "url": "https://github.com/john-kurkowski/tldextract",
         "description": "Accurately separates a URL\u2019s subdomain, domain, and public suffix, using the Public Suffix List (PSL).",
-        "stars": 2033,
+        "stars": 2034,
         "version": "5.4.0",
         "updated_at": "2026-10-03",
         "topics": [
@@ -3727,7 +3727,7 @@
         "full_name": "codelucas/newspaper",
         "url": "https://github.com/codelucas/newspaper",
         "description": "newspaper3k is a news, full-text, and article metadata extraction in Python 3. Advanced docs:",
-        "stars": 15196,
+        "stars": 15194,
         "version": "0.0.9",
         "updated_at": "2014-12-17",
         "topics": [
@@ -3874,7 +3874,7 @@
         "full_name": "WikiTeam/wikiteam",
         "url": "https://github.com/WikiTeam/wikiteam",
         "description": "Tools for downloading and preserving wikis. We archive wikis, from Wikipedia to tiniest wikis. As of 2026, WikiTeam has preserved more than 600,000 wikis.",
-        "stars": 878,
+        "stars": 879,
         "version": "-",
         "updated_at": "2026-01-10",
         "topics": [
@@ -3950,7 +3950,7 @@
         "full_name": "s0md3v/Photon",
         "url": "https://github.com/s0md3v/Photon",
         "description": "Incredibly fast crawler designed for OSINT.",
-        "stars": 13454,
+        "stars": 13455,
         "version": "v1.3.0",
         "updated_at": "2019-04-05",
         "topics": [
@@ -4089,7 +4089,7 @@
         "full_name": "shadowsocks/shadowsocks",
         "url": "https://github.com/shadowsocks/shadowsocks",
         "description": "-",
-        "stars": 33487,
+        "stars": 33486,
         "version": "2.9.1",
         "updated_at": "2017-01-02",
         "topics": []
